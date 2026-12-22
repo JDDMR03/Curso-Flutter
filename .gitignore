@@ -1,0 +1,31 @@
+# Backend de ChatGPT Sites: conserva su propio repositorio y despliegue.
+/sesion_05/proyecto/backend/
+
+# Dependencias y archivos generados de Flutter, Android y Node.
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/.gradle/
+**/build/
+**/coverage/
+**/node_modules/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Instaladores y paquetes de entrega: permanecen disponibles localmente.
+*.apk
+*.aab
+*.zip
+
+# Configuración local, credenciales y archivos del editor.
+**/local.properties
+**/key.properties
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+**/.idea/
+*.iml
+*.log
+.DS_Store
