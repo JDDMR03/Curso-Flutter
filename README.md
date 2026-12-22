@@ -1,15 +1,15 @@
-# Curso Flutter · Campus Agenda
+# Curso Flutter · Proyecto Curso
 
 Material y proyecto del curso de desarrollo Android con Flutter: cinco sesiones de dos horas.
 
 ## Estructura
 
-- `reto_1/`: proyecto que se irá completando durante las sesiones.
-- `docs/`: guías generales e instalación del entorno.
-- `sesion_01/` a `sesion_05/`: presentaciones y guías de cada sesión.
+- `proyecto_curso/`: app donde se integran todos los retos de las sesiones.
+- `docs/`: guía de instalación del entorno.
+- `sesion_01/` a `sesion_05/`: presentaciones de cada sesión.
 - `sesion_05/proyecto/app/`: demo final de referencia.
 
-El backend de ChatGPT Sites mantiene un repositorio independiente y se excluye de este repositorio. Los APK, las dependencias descargadas y los archivos generados también se excluyen.
+Las guías del instructor se conservan localmente y se excluyen de GitHub. El backend de ChatGPT Sites mantiene un repositorio independiente. Los APK, las dependencias descargadas y los archivos generados también se excluyen.
 
 ## Ejecutar el proyecto del curso
 
@@ -17,24 +17,42 @@ Con Flutter, el SDK Android y un dispositivo preparados:
 
 ```sh
 git clone https://github.com/JDDMR03/Curso-Flutter.git
-cd Curso-Flutter/reto_1
+cd Curso-Flutter/proyecto_curso
 flutter pub get
 flutter run
 ```
 
 ## Guardar el avance de cada sesión
 
-Desde la raíz de `Curso-Flutter`, agrega las carpetas que modificaste. Por ejemplo, al terminar la sesión 2:
+Los cambios de cada sesión se integran en `proyecto_curso/`. Al terminar una sesión, actualiza `version` en `proyecto_curso/pubspec.yaml` y crea un commit y una etiqueta con esa versión.
+
+Ejemplo para cuando se complete la sesión 2: cambia la versión a `0.2.0+2` y, desde la raíz de `Curso-Flutter`, ejecuta:
 
 ```sh
 git status
-git add reto_1 sesion_02
+git add proyecto_curso sesion_02
 git diff --cached --stat
-git commit -m "Sesión 2: filtro por día y formulario"
-git push
+git commit -m "v0.2.0: sesión 2, filtro y formulario"
+git tag -a v0.2.0 -m "Sesión 2: estado y formularios"
+git push origin main --follow-tags
 ```
 
-Usa un commit descriptivo por avance para poder consultar las versiones anteriores. Conserva `pubspec.lock` y utiliza la versión de Flutter acordada para el curso.
+Conserva `pubspec.lock` y utiliza la versión de Flutter acordada para el curso. Las etiquetas se crean al terminar el avance y permiten volver al código de esa sesión.
+
+## Versiones
+
+| Versión | Avance |
+| --- | --- |
+| `v0.1.0` | Base de interfaz de la sesión 1; app renombrada a Proyecto Curso. |
+
+Versiones previstas: `v0.2.0` para estado y formularios, `v0.3.0` para módulos, `v0.4.0` para API y `v0.5.0` para avisos. Se crearán cuando se complete cada etapa.
+
+Para practicar desde la primera versión en una rama nueva:
+
+```sh
+git fetch --tags
+git switch -c practica-sesion-1 v0.1.0
+```
 
 ## Recorrido
 

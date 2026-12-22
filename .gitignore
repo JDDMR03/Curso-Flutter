@@ -1,6 +1,11 @@
 # Backend de ChatGPT Sites: conserva su propio repositorio y despliegue.
 /sesion_05/proyecto/backend/
 
+# Material del instructor: conservar localmente y excluir de GitHub.
+**/Guia_Instructor_*.pdf
+/docs/Bloque_01_Fundamentos_e_introduccion.pdf
+/docs/Bloque_02_API_y_notificaciones.pdf
+
 # Dependencias y archivos generados de Flutter, Android y Node.
 **/.dart_tool/
 **/.pub-cache/
