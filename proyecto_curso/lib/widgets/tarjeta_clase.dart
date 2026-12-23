@@ -21,6 +21,8 @@ class TarjetaClase extends StatelessWidget {
                 Text('${clase.inicio} - ${clase.fin}'),
                 const SizedBox(width: 16),
                 Text(clase.aula),
+                const SizedBox(width: 16),
+                Text(clase.maestro),
               ],
             ),
           ],
